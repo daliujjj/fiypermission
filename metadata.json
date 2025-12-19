@@ -1,0 +1,8 @@
+
+{
+  "name": "FlashTransfer - Instant P2P Share",
+  "description": "A seamless cross-platform file transfer application for mobile and PC.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
